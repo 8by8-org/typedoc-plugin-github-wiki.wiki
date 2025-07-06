@@ -4,7 +4,7 @@
 
 > **asCircular**\<`T`\>(`array`): `T`[]
 
-Defined in: [as-circular.ts:18](https://github.com/8by8-org/typedoc-plugin-github-wiki/blob/f4102b417f2f3786909038293d9a4a7140be761d/src/as-circular.ts#L18)
+Defined in: [as-circular.ts:18](https://github.com/8by8-org/typedoc-plugin-github-wiki/blob/dc517b638291ec090da09cafa616dbbd1371b990/src/as-circular.ts#L18)
 
 Accepts an array and converts it into a circular array.
 
